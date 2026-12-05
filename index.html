@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panahon</title>
+    <link rel="icon" type="image/x-icon" href="image/favicon.svg">
+    <!-- CSS Styles -->
+    <link rel="stylesheet" href="main.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="loader-backdrop light-backdrop" role="status" aria-label="Loading weather">
+        <div class="loader" aria-hidden="true"></div>
+    </div>
+
+    <main>
+        <section id="current-weather__container">
+            <header>
+                <h3 class="logo">Panahon</h3>
+
+                <form class="search-form">
+                    <input class="search" type="text" name="search" placeholder="Search for a city" autofocus>
+                </form>
+            </header>
+
+            <ul class="results">
+
+                <!-- <li class="search-message">City not found!</li> -->
+                <!-- <li>
+                    <button type="button" class="search-result">
+                        <span class="result-name">Palawan</span>
+                        <span class="result-region">Philippines</span>
+                    </button>
+                </li> -->
+            </ul>
+
+            <div class="weather">
+                <div class=" address">
+                    <p class="place"></p>
+                    <span class="region"></span>
+                </div>
+                <button class="button" id="locate" type="button">Use my location</button>
+            </div>
+
+            <div class="current-weather">
+                <p class="temp-container">
+                    <span class="temp"></span>
+                    <span class="unit">°C</span>
+                </p>
+                <span class="weather-icon">
+                </span>
+            </div>
+            <p class="summary"></p>
+        </section>
+
+        <section id="details-section">
+            <ul>
+                <li>
+                    <span class="feelsLike-label">Feels like</span>
+                    <span class="feelsLike-value"></span>
+                </li>
+                <li>
+                    <span class="humidity-label">Humidity</span>
+                    <span class="humidity-value"></span>
+                </li>
+                <li>
+                    <span class="wind-label">Wind</span>
+                    <span class="wind-value"></span>
+                </li>
+                <li>
+                    <span class="rainChance-label">Chance of rain today</span>
+                    <span class="rainChance-value"></span>
+                </li>
+            </ul>
+        </section>
+
+        <section id="forecast-section">
+            <h2 class="forecast-title">Next 5 days</h2>
+            <ol class="forecast">
+                <!-- <li>
+                    <span class="forecast-day">Today</span>
+                    <span class="forecast-condition">
+                        <img src="" alt="">
+                        <span>Mostly clear</span>
+                    </span>
+                    <span class="forecast-range">25° / 34°</span>
+                </li>
+                <li>
+                    <span class="forecast-day">Saturday</span>
+                    <span class="forecast-condition">
+                        <img src="" alt="">
+                        <span class="forecast-range">Light drizzle</span>
+                    </span>
+                    <span class="forecast-range">26° / 33°</span>
+                </li>
+                <li>
+                    <span class="forecast-day">Sunday</span>
+                    <span class="forecast-condition">
+                        <img src="" alt="">
+                        <span class="forecast-range">Light drizzle</span>
+                    </span>
+                    <span class="forecast-range">26° / 33°</span>
+                </li>
+                <li>
+                    <span class="forecast-day">Monday</span>
+                    <span class="forecast-condition">
+                        <img src="" alt="">
+                        <span class="forecast-range">Drizzle</span>
+                    </span>
+                    <span class="forecast-range">26° / 33°</span>
+                </li>
+                <li>
+                    <span class="forecast-day">Tuesday</span>
+                    <span class="forecast-condition">
+                        <img src="" alt="">
+                        <span>Overcast</span>
+                    </span>
+                    <span class="forecast-range">26° / 33°</span>
+                </li> -->
+            </ol>
+        </section>
+    </main>
+
+    <script type="module" src="/js/controller.js"></script>
+</body>
+
+</html>
