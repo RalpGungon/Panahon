@@ -1,6 +1,3 @@
-// https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&daily=temperature_2m_max,temperature_2m_min,weather_code&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,wind_speed_10m,weather_code,rain
-// https://geocoding-api.open-meteo.com/v1/search?name=Berlin&count=10&language=en&format=json
-// /https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=15.909531061876377&lon=120.99526671030316&addressdetails=1
 export const WEATHER_URL = "https://api.open-meteo.com/v1/forecast?";
 export const GEOCODING_URL =
   "https://geocoding-api.open-meteo.com/v1/search?name=";
