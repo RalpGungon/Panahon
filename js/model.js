@@ -30,6 +30,8 @@ export class WeatherModel {
       const data = await getJSON(
         `${WEATHER_URL}latitude=${lat}&longitude=${lon}&${OPEN_METEO_PARAMETERS}`,
       );
+
+      console.log(data);
       state.location = {
         ...location,
         currTemp: +data.current.temperature_2m.toFixed(0),

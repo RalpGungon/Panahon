@@ -2,7 +2,7 @@ export const WEATHER_URL = "https://api.open-meteo.com/v1/forecast?";
 export const GEOCODING_URL =
   "https://geocoding-api.open-meteo.com/v1/search?name=";
 export const OPEN_METEO_PARAMETERS =
-  "daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,wind_speed_10m,weather_code,rain&timezone=auto";
+  "hourly=temperature_2m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,wind_speed_10m,weather_code,rain&timezone=auto";
 
 export const NOMINATIM_URL =
   "https://nominatim.openstreetmap.org/reverse?format=jsonv2&";
