@@ -34,7 +34,7 @@ export class WeatherModel {
         `${WEATHER_URL}latitude=${lat}&longitude=${lon}&${OPEN_METEO_PARAMETERS}`,
       );
 
-      console.log(data);
+      if (!data) return;
 
       state.location = {
         ...location,
@@ -64,8 +64,6 @@ export class WeatherModel {
       [CurrentWeatherView, detailsView, hourlyView, forecastView].map((obj) =>
         obj._render(state.location),
       );
-
-      console.log("Current location data: ", state.location);
     } catch (error) {
       throw error;
     } finally {
@@ -108,9 +106,6 @@ export class WeatherModel {
         lat: result.latitude,
         lon: result.longitude,
       }));
-
-      console.log("City Data:", data);
-      console.log(state.searchResults);
     } catch (error) {
       console.error(error);
     }
