@@ -48,9 +48,6 @@ main {
   margin: 0 auto;
   padding: 2.6rem 0 1rem 0;
 }
-
-/* HTML: <div class="loader"></div> */
-
 @keyframes l13 {
   100% {
     transform: rotate(1turn);
@@ -245,6 +242,53 @@ header {
   font-variant-numeric: tabular-nums;
 }
 
+/* Hourly Forecast */
+
+.hourlyForecast-title {
+  font: inherit;
+  font-weight: 600;
+  font-size: 1rem;
+  margin: 0 0 0.5rem;
+}
+
+.hourly-list {
+  display: flex;
+  gap: 0 1rem;
+  overflow-x: auto;
+  padding: 0 0 0.5rem;
+  border-top: 1px solid var(--line);
+}
+
+#hourlyForecast > .hourly-list li {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  gap: 1rem 0.15rem;
+  padding: 0.75rem 0.25rem;
+  text-align: center;
+  scroll-snap-align: start;
+}
+
+.hourly-hour {
+  font-size: 1rem;
+  text-transform: capitalize;
+  white-space: nowrap;
+  font-weight: 500;
+}
+.hourly-icon {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+.hourly-temp {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.hourly-rainchance {
+  min-height: 1.2em;
+  font-size: 0.8rem;
+}
+
 #forecast-section {
   margin-top: 4rem;
 }
@@ -265,8 +309,8 @@ header {
 .forecast-title {
   font: inherit;
   font-weight: 600;
-  margin: 0 0 0.5rem;
   font-size: 1rem;
+  margin: 0 0 0.5rem;
 }
 
 .forecast-day {
