@@ -1,12 +1,13 @@
 # Panahon
 
-Panahon is a browser-based weather application that shows current conditions
-and a multi-day forecast for Manila or a selected city.
+Panahon is a browser-based weather application that shows current conditions,
+24-hour hourly weather, and a five-day forecast for Manila or a selected city.
 
 ## Features
 
 - Displays the current temperature and weather summary
 - Shows current humidity, wind speed, apparent temperature, and rain probability
+- Displays an hourly forecast for the next 24 hours
 - Displays a forecast section with minimum and maximum temperatures
 - Searches for cities using the Open-Meteo geocoding API
 - Uses the browser Geolocation API to detect the user's location
@@ -15,18 +16,18 @@ and a multi-day forecast for Manila or a selected city.
 
 ## Technologies Used
 
-| Technology | Purpose |
-| --- | --- |
-| HTML5 | Application structure and semantic layout |
-| CSS3 | Styling, responsive layouts, and loading animations |
-| JavaScript ES Modules | Application logic and DOM updates |
-| [Day.js](https://dayjs.org/) | Formatting and comparing forecast dates |
-| [Open-Meteo Forecast API](https://open-meteo.com/) | Current weather and forecast data |
-| [Open-Meteo Geocoding API](https://open-meteo.com/en/docs/geocoding-api) | City search and coordinates |
-| [Nominatim](https://nominatim.org/) | Reverse geocoding for browser location names |
-| [Meteocons](https://github.com/basmilius/weather-icons) | Weather condition icons |
-| [Google Fonts](https://fonts.google.com/) | Bricolage Grotesque font |
-| npm | Dependency and package-lock management |
+| Technology                                                               | Purpose                                             |
+| ------------------------------------------------------------------------ | --------------------------------------------------- |
+| HTML5                                                                    | Application structure and semantic layout           |
+| CSS3                                                                     | Styling, responsive layouts, and loading animations |
+| JavaScript ES Modules                                                    | Application logic and DOM updates                   |
+| [Day.js](https://dayjs.org/)                                             | Formatting and comparing forecast dates             |
+| [Open-Meteo Forecast API](https://open-meteo.com/)                       | Current weather and forecast data                   |
+| [Open-Meteo Geocoding API](https://open-meteo.com/en/docs/geocoding-api) | City search and coordinates                         |
+| [Nominatim](https://nominatim.org/)                                      | Reverse geocoding for browser location names        |
+| [Meteocons](https://github.com/basmilius/weather-icons)                  | Weather condition icons                             |
+| [Google Fonts](https://fonts.google.com/)                                | Bricolage Grotesque font                            |
+| npm                                                                      | Dependency and package-lock management              |
 
 No API key is required for the public APIs used by this project.
 
@@ -39,7 +40,7 @@ panahon/
 ├── package.json
 ├── package-lock.json
 ├── .gitignore
-├── image/
+├── assets/
 │   └── favicon.svg
 └── js/
     ├── Geolocation.js
@@ -51,6 +52,7 @@ panahon/
         ├── currentWeatherView.js
         ├── detailsView.js
         ├── forecastView.js
+        ├── hourlyView.js
         ├── searchResultView.js
         └── weatherView.js
 ```
@@ -62,7 +64,7 @@ panahon/
 - `js/config.js` contains API endpoints, request parameters, and weather mappings.
 - `js/helper.js` provides the shared `fetch` and JSON response helper.
 - `js/Geolocation.js` wraps the browser Geolocation API in a promise.
-- `js/views/` contains modules that render the weather, details, forecast, and search results.
+- `js/views/` contains modules that render the weather, details, hourly forecast, daily forecast, and search results.
 
 ## Installation and Setup
 
@@ -117,7 +119,7 @@ There is currently no `start` or `dev` npm script in `package.json`.
 2. View weather for Manila, the default location, or allow location access and select **Use my location**.
 3. Enter a city name in the search field and submit the form.
 4. Choose one of the returned city results to load its weather.
-5. Review the current temperature, weather summary, daily details, and forecast.
+5. Review the current temperature, weather summary, daily details, next 24 hours, and five-day forecast.
 
 Example city searches include `Manila`, `Tokyo`, `Berlin`, or `New York`.
 
@@ -134,12 +136,11 @@ Application screenshots are not currently included in the repository.
 
 ## Live Demo
 
-**Live demo:** [Add the deployed application URL here]
+**Live demo:** [https://panahon-miur.onrender.com](https://panahon-miur.onrender.com)
 
 ## Future Improvements
 
 - Add unit selection for Celsius and Fahrenheit
-- Add hourly weather forecasts
 - Improve loading and error states for API failures
 - Cache recently searched locations
 - Add support for more languages
