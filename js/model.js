@@ -51,7 +51,7 @@ export class WeatherModel {
           rain_chance: data.daily.precipitation_probability_max[i],
         })),
 
-        hourly: data.hourly.time.slice(0, 10).map((t, i) => {
+        hourly: data.hourly.time.slice(0, 24).map((t, i) => {
           const hour = dayjs(t);
           return {
             time: hour.isSame(dayjs(), "hour") ? "Now" : hour.format("h A"),
