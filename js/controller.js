@@ -47,7 +47,6 @@ export class WeatherController {
       console.error(error.message);
       if (error.code === 1 || error.code === 2 || error.code === 3) {
         await model.loadWeather(state.default_location);
-        const controller = new AbortController();
       }
     } finally {
       CurrentWeatherView._hideSpinner();

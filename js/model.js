@@ -7,9 +7,12 @@ import {
 
 import CurrentWeatherView from "./views/currentWeatherView.js";
 import detailsView from "./views/detailsView.js";
+import hourlyView from "./views/hourlyView.js";
 import forecastView from "./views/forecastView.js";
 import searchResultView from "./views/searchResultView.js";
 import { getJSON } from "./helper.js";
+
+import dayjs from "https://cdn.jsdelivr.net/npm/dayjs@1.11.19/+esm";
 
 export const state = {
   default_location: {
@@ -30,6 +33,9 @@ export class WeatherModel {
       const data = await getJSON(
         `${WEATHER_URL}latitude=${lat}&longitude=${lon}&${OPEN_METEO_PARAMETERS}`,
       );
+
+      if (!data) return;
+
       state.location = {
         ...location,
         currTemp: +data.current.temperature_2m.toFixed(0),
@@ -44,13 +50,20 @@ export class WeatherModel {
           min: +data.daily.temperature_2m_min[i].toFixed(0),
           rain_chance: data.daily.precipitation_probability_max[i],
         })),
+
+        hourly: data.hourly.time.slice(0, 24).map((t, i) => {
+          const hour = dayjs(t);
+          return {
+            time: hour.isSame(dayjs(), "hour") ? "Now" : hour.format("h A"),
+            temperature: Math.round(data.hourly.temperature_2m[i]),
+            weatherCode: data.hourly.weather_code[i],
+          };
+        }),
       };
 
-      [CurrentWeatherView, detailsView, forecastView].map((obj) =>
+      [CurrentWeatherView, detailsView, hourlyView, forecastView].map((obj) =>
         obj._render(state.location),
       );
-
-      console.log("Current location data: ", state.location);
     } catch (error) {
       throw error;
     } finally {
@@ -93,9 +106,6 @@ export class WeatherModel {
         lat: result.latitude,
         lon: result.longitude,
       }));
-
-      console.log("City Data:", data);
-      console.log(state.searchResults);
     } catch (error) {
       console.error(error);
     }
