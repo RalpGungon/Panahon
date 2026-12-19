@@ -149,7 +149,7 @@ Geolocation requires browser permission and may require HTTPS or `localhost` to 
 
 ## Live Demo
 
-**Live demo:** [https://panahon-miur.onrender.com]
+**Live demo:** [View Panahon](https://panahon-miur.onrender.com)
 
 ## Future Improvements
 
