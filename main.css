@@ -131,6 +131,16 @@ header {
   background: color-mix(in srgb, var(--ink) 8%, transparent);
 }
 
+.result-name {
+  margin-right: 2rem;
+}
+
+.result-region {
+  font-weight: 400;
+  color: var(--ink-soft);
+  text-align: right;
+}
+
 .weather {
   display: flex;
   justify-content: space-between;
