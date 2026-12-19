@@ -1,4 +1,4 @@
-import { WEATHER_ICONS } from "../config.js";
+import { WEATHER_ICONS_DAY } from "../config.js";
 
 class HourlyForecastView {
   #parentElement = document.querySelector(".hourly-list");
@@ -9,7 +9,7 @@ class HourlyForecastView {
         return `
             <li>
                 <span class="hourly-hour">${time}</span>
-                <img class="hourly-icon" src="${WEATHER_ICONS[weatherCode]}" alt="Icon">
+                <img class="hourly-icon" src="${WEATHER_ICONS_DAY[weatherCode]}" alt="Icon">
                 <span class="hourly-temp">${temperature}°</span>
            </li>
         `;

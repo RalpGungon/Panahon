@@ -41,7 +41,7 @@ export const WEATHER_SUMMARY = {
   99: "Thunderstorm with heavy hail",
 };
 
-export const WEATHER_ICONS = {
+export const WEATHER_ICONS_DAY = {
   0: `${METEOCONS_URL}fill/clear-day.svg`,
   1: `${METEOCONS_URL}fill/partly-cloudy-day.svg`,
   2: `${METEOCONS_URL}fill/partly-cloudy-day.svg`,

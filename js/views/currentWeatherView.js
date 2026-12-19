@@ -1,4 +1,4 @@
-import { WEATHER_ICONS, WEATHER_SUMMARY } from "../config.js";
+import { WEATHER_ICONS_DAY, WEATHER_SUMMARY } from "../config.js";
 
 class CurrentWeatherView {
   placeEl = document.querySelector(".place");
@@ -20,17 +20,14 @@ class CurrentWeatherView {
 
   _generateIcon(loc) {
     const iconImage = document.createElement("img");
-    iconImage.src = WEATHER_ICONS[loc.weatherCode];
+    iconImage.src = WEATHER_ICONS_DAY[loc.weatherCode];
     iconImage.alt = "Icon";
     this.weatherIcon_container.replaceChildren(iconImage);
   }
 
   _showSpinner() {
     this.spinnerCount += 1;
-    if (
-      this.spinnerCount > 1 ||
-      document.querySelector(".loader-backdrop")
-    ) {
+    if (this.spinnerCount > 1 || document.querySelector(".loader-backdrop")) {
       return;
     }
 

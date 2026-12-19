@@ -1,6 +1,6 @@
 // import dayjs from "dayjs";
 import dayjs from "https://cdn.jsdelivr.net/npm/dayjs@1.11.19/+esm";
-import { WEATHER_ICONS, WEATHER_SUMMARY } from "../config.js";
+import { WEATHER_ICONS_DAY, WEATHER_SUMMARY } from "../config.js";
 
 class ForecastView {
   forecastEl = document.querySelector(".forecast");
@@ -16,7 +16,7 @@ class ForecastView {
             </span>
 
             <span class="forecast-condition">
-              <img src="${WEATHER_ICONS[data.weatherCode]}" alt="Icon">
+              <img src="${WEATHER_ICONS_DAY[data.weatherCode]}" alt="Icon">
               <span>${WEATHER_SUMMARY[data.weatherCode]}</span>
             </span>
 
