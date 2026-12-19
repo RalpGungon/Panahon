@@ -183,9 +183,9 @@ header {
 }
 
 .current-weather {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
   gap: 1rem;
   margin-top: 2.5rem;
 }
@@ -193,11 +193,12 @@ header {
 .temp-container {
   display: flex;
   align-items: flex-start;
+  min-width: 0;
 }
 
 .temp {
   font: inherit;
-  font-size: clamp(7rem, 30vw, 13rem);
+  font-size: clamp(5rem, 25vw, 9rem);
   line-height: 0.85;
   letter-spacing: -0.04em;
   font-weight: 300;
@@ -209,10 +210,15 @@ header {
   letter-spacing: 0;
 }
 
+.weather-icon {
+  width: clamp(5rem, 24vw, 7.5rem);
+}
+
 .weather-icon img {
+  display: block;
+  width: 100%;
+  height: auto;
   flex: none;
-  height: 100%;
-  width: clamp(6.5rem, 28vw, 11rem);
 }
 
 .summary {
