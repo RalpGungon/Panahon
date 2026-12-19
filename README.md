@@ -127,12 +127,15 @@ Geolocation requires browser permission and may require HTTPS or `localhost` to 
 
 ## Screenshots
 
-Application screenshots are not currently included in the repository.
+![Current weather desktop view](./assets/screenshots/current_temp_desktop.png)
 
-```text
-![Panahon desktop view](screenshots/panahon-desktop.png)
-![Panahon mobile view](screenshots/panahon-mobile.png)
-```
+![Current weather mobile view](./assets/screenshots/current_mobile.jpg)
+
+![Next 24 hours desktop view](./assets/screenshots/next24hrs_desktop.png)
+
+![Next 5 days desktop view](./assets/screenshots/next5days_desktop.png)
+
+![Next 5 days mobile view](./assets/screenshots/next5days_mobile.jpg)
 
 ## Live Demo
 
