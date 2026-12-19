@@ -41,7 +41,13 @@ panahon/
 ├── package-lock.json
 ├── .gitignore
 ├── assets/
-│   └── favicon.svg
+│   ├── favicon.svg
+│   └── screenshots/
+│       ├── current_mobile.jpg
+│       ├── current_temp_desktop.png
+│       ├── next24hrs_desktop.png
+│       ├── next5days_desktop.png
+│       └── next5days_mobile.jpg
 └── js/
     ├── Geolocation.js
     ├── config.js
@@ -127,13 +133,17 @@ Geolocation requires browser permission and may require HTTPS or `localhost` to 
 
 ## Screenshots
 
-![Current weather desktop view](./assets/screenshots/current_temp_desktop.png)
+**Desktop**
 
-![Current weather mobile view](./assets/screenshots/current_mobile.jpg)
+![Current weather desktop view](./assets/screenshots/current_temp_desktop.png)
 
 ![Next 24 hours desktop view](./assets/screenshots/next24hrs_desktop.png)
 
 ![Next 5 days desktop view](./assets/screenshots/next5days_desktop.png)
+
+**Mobile**
+
+![Current weather mobile view](./assets/screenshots/current_mobile.jpg)
 
 ![Next 5 days mobile view](./assets/screenshots/next5days_mobile.jpg)
 
