@@ -35,7 +35,6 @@ export class WeatherModel {
       );
 
       if (!data) return;
-
       state.location = {
         ...location,
         currTemp: +data.current.temperature_2m.toFixed(0),
@@ -44,6 +43,7 @@ export class WeatherModel {
         wind: +data.current.wind_speed_10m.toFixed(0),
         weatherCode: +data.current.weather_code,
         rain_chance: data.daily.precipitation_probability_max[0],
+        isNight: +data.current.is_day,
         forecast: data.daily.time.map((date, i) => ({
           date,
           max: +data.daily.temperature_2m_max[i].toFixed(0),

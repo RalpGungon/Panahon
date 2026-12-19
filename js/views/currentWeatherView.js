@@ -1,4 +1,8 @@
-import { WEATHER_ICONS_DAY, WEATHER_SUMMARY } from "../config.js";
+import {
+  WEATHER_ICONS_DAY,
+  WEATHER_ICONS_NIGHT,
+  WEATHER_SUMMARY,
+} from "../config.js";
 
 class CurrentWeatherView {
   placeEl = document.querySelector(".place");
@@ -9,8 +13,11 @@ class CurrentWeatherView {
   locationBtnEl = document.querySelector(".button");
   bodyEl = document.querySelector("body");
   spinnerCount = 0;
+  isDay;
 
   _render(data) {
+    this.isDay = data.isNight;
+
     this.placeEl.textContent = data.name;
     this.regionEl.textContent = data.region;
     this.currentTempEl.textContent = data.currTemp;
@@ -20,7 +27,9 @@ class CurrentWeatherView {
 
   _generateIcon(loc) {
     const iconImage = document.createElement("img");
-    iconImage.src = WEATHER_ICONS_DAY[loc.weatherCode];
+    iconImage.src = this.isDay
+      ? WEATHER_ICONS_DAY[loc.weatherCode]
+      : WEATHER_ICONS_NIGHT[loc.weatherCode];
     iconImage.alt = "Icon";
     this.weatherIcon_container.replaceChildren(iconImage);
   }

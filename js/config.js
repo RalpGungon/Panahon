@@ -2,7 +2,7 @@ export const WEATHER_URL = "https://api.open-meteo.com/v1/forecast?";
 export const GEOCODING_URL =
   "https://geocoding-api.open-meteo.com/v1/search?name=";
 export const OPEN_METEO_PARAMETERS =
-  "hourly=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,wind_speed_10m,weather_code,rain&timezone=auto";
+  "hourly=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code&current=is_day,temperature_2m,relative_humidity_2m,apparent_temperature,is_day,wind_speed_10m,weather_code,rain&timezone=auto";
 
 export const NOMINATIM_URL =
   "https://nominatim.openstreetmap.org/reverse?format=jsonv2&";
@@ -71,4 +71,35 @@ export const WEATHER_ICONS_DAY = {
   96: `${METEOCONS_URL}fill/thunderstorms-extreme.svg`,
   97: `${METEOCONS_URL}fill/thunderstorms-extreme.svg`,
   99: `${METEOCONS_URL}fill/thunderstorms-extreme.svg`,
+};
+export const WEATHER_ICONS_NIGHT = {
+  0: `${METEOCONS_URL}fill/clear-night.svg`,
+  1: `${METEOCONS_URL}fill/partly-cloudy-night.svg`,
+  2: `${METEOCONS_URL}fill/partly-cloudy-night.svg`,
+  3: `${METEOCONS_URL}fill/overcast-night.svg`,
+  45: `${METEOCONS_URL}fill/fog-night.svg`,
+  48: `${METEOCONS_URL}fill/fog-night.svg`,
+  51: `${METEOCONS_URL}fill/partly-cloudy-night-drizzle.svg`,
+  53: `${METEOCONS_URL}fill/partly-cloudy-night-drizzle.svg`,
+  55: `${METEOCONS_URL}fill/partly-cloudy-night-drizzle.svg`,
+  56: `${METEOCONS_URL}fill/partly-cloudy-night-sleet.svg`,
+  57: `${METEOCONS_URL}fill/partly-cloudy-night-sleet.svg`,
+  61: `${METEOCONS_URL}fill/partly-cloudy-night-rain.svg`,
+  63: `${METEOCONS_URL}fill/partly-cloudy-night-rain.svg`,
+  65: `${METEOCONS_URL}fill/partly-cloudy-night-rain.svg`,
+  66: `${METEOCONS_URL}fill/partly-cloudy-night-sleet.svg`,
+  67: `${METEOCONS_URL}fill/partly-cloudy-night-sleet.svg`,
+  71: `${METEOCONS_URL}fill/partly-cloudy-night-snow.svg`,
+  73: `${METEOCONS_URL}fill/partly-cloudy-night-snow.svg`,
+  75: `${METEOCONS_URL}fill/partly-cloudy-night-snow.svg`,
+  77: `${METEOCONS_URL}fill/partly-cloudy-night-snow.svg`,
+  80: `${METEOCONS_URL}fill/partly-cloudy-night-rain.svg`,
+  81: `${METEOCONS_URL}fill/partly-cloudy-night-rain.svg`,
+  82: `${METEOCONS_URL}fill/extreme-night-rain.svg`,
+  85: `${METEOCONS_URL}fill/partly-cloudy-night-snow.svg`,
+  86: `${METEOCONS_URL}fill/partly-cloudy-night-snow.svg`,
+  95: `${METEOCONS_URL}fill/thunderstorms-night.svg`,
+  96: `${METEOCONS_URL}fill/thunderstorms-night-rain.svg`,
+  97: `${METEOCONS_URL}fill/thunderstorms-night-rain.svg`,
+  99: `${METEOCONS_URL}fill/thunderstorms-night-rain.svg`,
 };

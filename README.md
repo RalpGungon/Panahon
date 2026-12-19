@@ -136,7 +136,7 @@ Application screenshots are not currently included in the repository.
 
 ## Live Demo
 
-**Live demo:** [https://panahon-miur.onrender.com](https://panahon-miur.onrender.com)
+**Live demo:** [https://panahon-miur.onrender.com]
 
 ## Future Improvements
 
